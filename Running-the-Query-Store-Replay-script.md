@@ -14,3 +14,4 @@ The Query Store Replay script expects a number of parameters that need to be sup
 - **FileLocation** (optional): Specify a folder where the extracted execution plans, replay scripts and log files are stored on your local machine. By default this location is the My Documents folder. 
 - **ExportOnly** (optional): When you set **ExportOnly** to $true the Query Store Replay script will only export execution plans and query statement to the export folders and not replay the workload against the **TargetDatabase**.
 
+## Examples
