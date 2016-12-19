@@ -23,6 +23,7 @@ In this phase the Query Store Replay script will extract all of the execution pl
 
 ## 5. Query statement and parameter extraction
 After the extraction of the execution plans, the Query Store Replay script will move through all the execution plans one at a time and extract the query statement from the XML. If any parameters were supplied in the query statement the Query Store Replay script will extract those as well.
+**Note:** The parameters that are extracted are those used for the last compilation of the execution plan.
 
 ![Extracted Query Statements](http://www.dotnine.net/wp-content/uploads/qsr_extracted_queries_wiki_01.png)
 
