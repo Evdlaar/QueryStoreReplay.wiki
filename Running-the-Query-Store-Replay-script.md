@@ -15,3 +15,11 @@ The Query Store Replay script expects a number of parameters that need to be sup
 - **ExportOnly** (optional): When you set **ExportOnly** to $true the Query Store Replay script will only export execution plans and query statement to the export folders and not replay the workload against the **TargetDatabase**.
 
 ## Examples
+Various examples van be found on this Wiki on the "[Examples](https://github.com/Evdlaar/QueryStoreReplay/wiki/Examples)" page.
+
+## Getting help
+A description of the parameters and function of the script can be retrieved when running Get-Help from a Powershell window against the QueryStoreReplay.ps1 script like so:
+
+`Get-Help .\QueryStoreReplay.ps1 -Full`
+
+If you run into issues or bugs when using the Query Store Replay script please contact me on Twitter @evdlaar or post a new issue [on this GitHub page](https://github.com/Evdlaar/QueryStoreReplay/issues).
