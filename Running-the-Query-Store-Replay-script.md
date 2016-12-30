@@ -13,6 +13,10 @@ The Query Store Replay script expects a number of parameters that need to be sup
 - **TimeWindow** (required): This value determines how far back in time we go to retrieve query statements from the Query Store. For instance, setting the **TimeWindow** to a value of '4' means that the last 4 hours of (unique) execution plans will extracted from the **SourceDatabase**.
 - **FileLocation** (optional): Specify a folder where the extracted execution plans, replay scripts and log files are stored on your local machine. By default this location is the My Documents folder. 
 - **ExportOnly** (optional): When you set **ExportOnly** to $true the Query Store Replay script will only export execution plans and query statement to the export folders and not replay the workload against the **TargetDatabase**.
+- **SelectOnly** (optional): If set to $false not only SELECT statements will generate a replay .sql file but also UPDATE, INSERT and DELETE statements. By default the setting is set to $true which means only SELECT queries will be replayed against the **TargetDatabase**.
+- **PlanConsistency** (optional): If set to $true an extra check will be ran to detect non-consistent execution plan generation on the **TargetServer**. This parameter requires the Query Store to be enabled on the **TargetDatabase**.
+- **ComparePerf** (optional): If set to $true the last duration metrics of the query execution on the source and target are recorded and returned. This parameter requires the Query Store to be enabled on the **TargetDatabase**.
+- **IncludeStatements** (optional): If set to $true the table returned by the **ComparePerf** parameter also includes the first 100 characters of the query statement.
 
 ## Examples
 Various examples van be found on this Wiki on the "[Examples](https://github.com/Evdlaar/QueryStoreReplay/wiki/Examples)" page.
